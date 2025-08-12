@@ -1,0 +1,6 @@
+opencv-python
+numpy
+torch>=1.10.0
+ultralytics>=8.0.0
+matplotlib
+timm
