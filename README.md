@@ -94,13 +94,6 @@ Project/
 * Arduino Nano (distance sensor control)
 * HC-SR04 or similar distance sensor
 
----
-
-## 📜 License
-
-MIT License – see [LICENSE](LICENSE) for details.
-
----
 
 ## 👥 Acknowledgments
 
@@ -108,9 +101,7 @@ Developed in collaboration with **Yad Sarah**
 YOLOv8 by [Ultralytics](https://github.com/ultralytics/ultralytics)
 MiDaS by [Intel ISL](https://github.com/isl-org/MiDaS)
 ROS 2 by [Open Robotics](https://www.ros.org/)
-
 ````
-
 ---
 
 
